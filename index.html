@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio | Développeur Full-Stack</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <nav class="navbar">
+            <a href="#home" class="logo">Faty<span>.Dev</span></a>
+            
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link">Accueil</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">À propos</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link">Projets</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h1>Bonjour, je suis <span class="highlight">Faty Ndao</span></h1>
+                <h2>Développeur Full-Stack</h2>
+                <p>Passionnée par la création d'applications web modernes, robustes et centrées sur l'expérience utilisateur.</p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">Voir mes projets</a>
+                    <a href="#contact" class="btn btn-secondary">Me contacter</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="about section-padding" id="about">
+            <div class="container">
+                <h2 class="section-title">À Propos <span>de moi</span></h2>
+                <div class="about-wrapper">
+                    <div class="about-text">
+                        <p>Étudiante passionnée en ingénierie logicielle, je conçois des solutions web performantes et évolutives. Mon approche combine une logique algorithmique rigoureuse à une sensibilité design pour créer des produits numériques de bout en bout.</p>
+                        <p>Toujours curieuse d'apprendre et de relever de nouveaux défis techniques, j'accorde une grande importance à la propreté du code et aux bonnes pratiques de développement.</p>
+                    </div>
+                    <div class="about-skills">
+                        <h3>Mes Compétences</h3>
+                        <div class="skills-grid">
+                            <div class="skill-card"><i class="fab fa-java"></i> Java</div>
+                            <div class="skill-card"><i class="fab fa-python"></i> Python</div>
+                            <div class="skill-card"><i class="fab fa-php"></i> PHP</div>
+                            <div class="skill-card"><i class="fas fa-database"></i> SQL / MySQL</div>
+                            <div class="skill-card"><i class="fab fa-html5"></i> HTML5 / CSS3</div>
+                            <div class="skill-card"><i class="fab fa-js"></i> JavaScript</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="projects section-padding" id="projects">
+            <div class="container">
+                <h2 class="section-title">Mes <span>Projets</span></h2>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-info">
+                            <h3>Système de Détection du Décrochage</h3>
+                            <p>Une plateforme intelligente permettant de suivre les performances des apprenants et de détecter de manière précoce les risques d'abandon scolaire.</p>
+                            <div class="project-tags">
+                                <span>Java</span>
+                                <span>MySQL</span>
+                                <span>Algorithmique</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn-link"><i class="fab fa-github"></i> Code</a>
+                                <a href="#" class="btn-link"><i class="fas fa-external-link-alt"></i> Live</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-info">
+                            <h3>Plateforme Vitrine - TRESCA</h3>
+                            <p>Conception et intégration d'un site web moderne et responsive pour une entreprise de construction et de BTP, mettant en valeur leurs réalisations.</p>
+                            <div class="project-tags">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn-link"><i class="fab fa-github"></i> Code</a>
+                                <a href="#" class="btn-link"><i class="fas fa-external-link-alt"></i> Live</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-info">
+                            <h3>API Gestion de Données Professionnelles</h3>
+                            <p>Développement d'une architecture backend optimisée exploitant les dernières fonctionnalités avancées de Java (Streams, Optional, Java Time API).</p>
+                            <div class="project-tags">
+                                <span>Java 21</span>
+                                <span>Streams</span>
+                                <span>Backend</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn-link"><i class="fab fa-github"></i> Code</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact section-padding" id="contact">
+            <div class="container">
+                <h2 class="section-title">Me <span>Contacter</span></h2>
+                <div class="contact-wrapper">
+                    <div class="contact-info">
+                        <h3>Discutons de votre projet</h3>
+                        <p>N'hésitez pas à me contacter pour toute collaboration, opportunité d'alternance ou simple échange technique.</p>
+                        <div class="contact-socials">
+                            <a href="https://github.com" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                            <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    
+                    <form id="contact-form" class="contact-form" novalidate>
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Votre Nom" required>
+                            <small class="error-message">Le nom est requis.</small>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Votre Email" required>
+                            <small class="error-message">Veuillez entrer un email valide.</small>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" placeholder="Votre Message" required></textarea>
+                            <small class="error-message">Le message ne peut pas être vide.</small>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Envoyer le message</button>
+                        <div id="form-status" class="form-status"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 Faty.Dev. Tous droits réservés.</p>
+            <ul class="footer-links">
+                <li><a href="#home">Accueil</a></li>
+                <li><a href="#about">À propos</a></li>
+                <li><a href="#projects">Projets</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
