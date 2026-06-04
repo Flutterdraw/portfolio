@@ -1,7 +1,7 @@
 document.addEventListener('DOMContentLoaded', () => {
     
     // ==========================================================================
-    // MENU BURGER (RESPONSIVE)
+    // MENU BURGER RESPONSIVE (AVEC BLOCAGE DU SCROLL EFFECT)
     // ==========================================================================
     const hamburger = document.querySelector('.hamburger');
     const navMenu = document.querySelector('.nav-menu');
@@ -10,13 +10,11 @@ document.addEventListener('DOMContentLoaded', () => {
     const toggleMenu = () => {
         hamburger.classList.toggle('active');
         navMenu.classList.toggle('active');
-        // Empêche le défilement de l'arrière-plan quand le menu est ouvert
         document.body.style.overflow = navMenu.classList.contains('active') ? 'hidden' : 'auto';
     };
 
     hamburger.addEventListener('click', toggleMenu);
 
-    // Fermeture du menu lors du clic sur un lien
     navLinks.forEach(link => {
         link.addEventListener('click', () => {
             if (navMenu.classList.contains('active')) {
@@ -25,9 +23,8 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-
     // ==========================================================================
-    // DEFILEMENT FLUIDE (SMOOTH SCROLL) ET LIEN ACTIF
+    // SUIVI DU DEFILEMENT (AJOUTE LA CLASSE ACTIVE SUR LES LIENS)
     // ==========================================================================
     const sections = document.querySelectorAll('section[id]');
 
@@ -36,7 +33,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         sections.forEach(current => {
             const sectionHeight = current.offsetHeight;
-            const sectionTop = current.offsetTop - 100; // Ajustement lié à la hauteur du header fixe
+            const sectionTop = current.offsetTop - 120; // Décalage pour le menu flottant bubble
             const sectionId = current.getAttribute('id');
             const targetNavLink = document.querySelector(`.nav-menu a[href*=${sectionId}]`);
 
@@ -52,20 +49,17 @@ document.addEventListener('DOMContentLoaded', () => {
 
     window.addEventListener('scroll', scrollActive);
 
-
     // ==========================================================================
-    // VALIDATION DU FORMULAIRE DE CONTACT
+    // VALIDATION MIGNONNE DU FORMULAIRE
     // ==========================================================================
     const contactForm = document.getElementById('contact-form');
     const formStatus = document.getElementById('form-status');
 
-    // Fonction de validation Regex pour l'email
     const isValidEmail = (email) => {
         const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
         return emailRegex.test(email);
     };
 
-    // Validation d'un champ individuel
     const validateField = (inputElement) => {
         const formGroup = inputElement.parentElement;
         let isValid = true;
@@ -89,7 +83,7 @@ document.addEventListener('DOMContentLoaded', () => {
         return isValid;
     };
 
-    // Écoute des changements à la saisie pour retirer l'état invalide en temps réel
+    // Nettoyage de l'état d'erreur à la saisie
     contactForm.querySelectorAll('input, textarea').forEach(input => {
         input.addEventListener('input', () => {
             if (input.value.trim() !== '') {
@@ -99,14 +93,13 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // Soumission du formulaire
+    // Envoi du formulaire
     contactForm.addEventListener('submit', (e) => {
-        e.preventDefault(); // Empêche le rechargement de la page
+        e.preventDefault();
 
         const inputs = contactForm.querySelectorAll('input, textarea');
         let isFormValid = true;
 
-        // Validation globale de tous les champs
         inputs.forEach(input => {
             if (!validateField(input)) {
                 isFormValid = false;
@@ -114,20 +107,17 @@ document.addEventListener('DOMContentLoaded', () => {
         });
 
         if (isFormValid) {
-            // Affichage du message de succès
-            formStatus.textContent = "Message envoyé avec succès ! (Simulation)";
-            formStatus.style.color = "var(--success-color)";
+            formStatus.textContent = "Lettre envoyée avec succès ! ✨ 🍰";
+            formStatus.style.color = "var(--text-color)";
             
-            // Réinitialisation du formulaire
             contactForm.reset();
 
-            // Efface le message après 5 secondes
             setTimeout(() => {
                 formStatus.textContent = "";
             }, 5000);
         } else {
-            formStatus.textContent = "Veuillez remplir correctement tous les champs.";
-            formStatus.style.color = "var(--error-color)";
+            formStatus.textContent = "Oups ! Regarde les petites erreurs au-dessus... 🐾";
+            formStatus.style.color = "#ec8ba0";
         }
     });
 });
